@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/acidanthera/OpenCorePkg/master/Docs/Logos/OpenCore_with_text_Small.png" width="300" alt="OpenCore Logo">
 </p>
 
+# Emergency
+A critical problem has occurred with this EFI. The sound is completely dead. Naturally, I should fix it and re-upload it, but I am unable to do so because my skills are not yet sufficient. I apologize, but the only option was for you all to resolve this issue yourselves. I apologize once again.
 # Surface-Go-2-Hackintosh-EFI
 First of all, before starting this document, I would like to thank [lzhoang2801's OpenCore Simplify.](https://github.com/lzhoang2801/OpCore-Simplify) for helping to create the EFI.
 This EFI for Surface Go 2 supports Hackintosh Sequoia and Tahoe.
