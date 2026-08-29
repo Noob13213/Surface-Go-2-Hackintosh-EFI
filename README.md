@@ -3,7 +3,7 @@
 </p>
 
 # Emergency
-A critical problem has occurred with this EFI. The sound is completely dead. Naturally, I should fix it and re-upload it, but I am unable to do so because my skills are not yet sufficient. I apologize, but the only option was for you all to resolve this issue yourselves. I apologize once again. Also, this Hackintosh EFI has one issue with the trackpad. While I managed to resolve it on my own laptop, the solution might not work the same way for everyone else, so I have decided not to share it publicly.
+A critical problem has occurred with this EFI. The sound is completely dead. Naturally, I should fix it and re-upload it, but I am unable to do so because my skills are not yet sufficient. I apologize, but the only option was for you all to resolve this issue yourselves. I apologize once again. Also, this Hackintosh EFI has one issue with the trackpad. While I managed to resolve it on my own laptop, the solution might not work the same way for everyone else, so I have decided not to share it publicly.Also, if you would like, I will upload the purely self-made EFI for Hackintosh Ventura later.
 # Advantages of my EFI
 The EFI I created does have some issues with audio and the trackpad, and it takes about a minute or two to boot up, but otherwise, it works quite well—and the touchscreen functions normally, too. I won't say any more than that. Rather than spoiling everything, I’d like you to simply know what this EFI offers and enjoy the process of discovering—on your own—fascinating features, functions that work better here than elsewhere, or capabilities that simply don't work in other EFIs.
 # Surface-Go-2-Hackintosh-EFI
